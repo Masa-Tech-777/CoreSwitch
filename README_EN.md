@@ -2,7 +2,7 @@ CoreSwitch
 README EN / Distribution Guide
 ============================================================
 
-v3.0.15
+v3.0.16
 
 ■ Introduction
 
@@ -40,6 +40,14 @@ ClipSel and Alt-Space require administrator approval at launch.
 Use Commander Settings (司令塔設定) to choose whether CoreSwitch starts with
 Windows and which resident modules start automatically. The window's close
 button hides it. Use Exit Commander (司令塔を終了) to exit CoreSwitch.
+
+■ Use AI Newline (Enter-kun) in Chrome
+
+This Chrome extension makes Enter start a new line and Ctrl+Enter send in
+supported AI chats. Click Enterくん in the Commander to see the ten supported
+sites. Click Chrome ウェブストアへ to open the Chrome Web Store and add the
+extension. Open CoreSwitch AI Newline from Chrome's Extensions menu and check
+Enable AI Newline. Click キャンセル to close the guide.
 
 ■ Try ClipSel in a Minute
 
