@@ -1,10 +1,12 @@
-CoreSwitch 2026年12月5日
-README EN / Distribution Guide
-============================================================
+# CoreSwitch
 
-v3.0.21
+[日本語版 README](README.md)
 
-■ Introduction
+**v3.0.21**
+
+**Free for five days (120 hours) from first launch.** When the trial expires, the modules stop. Purchase information and license registration remain available.
+
+## Introduction
 
 CoreSwitch is a Windows application developed in Japan to make everyday tasks
 quicker. Use it to reuse something you copied earlier, separate windows by task,
@@ -14,20 +16,20 @@ main window, called the Commander.
 Find the installed version at the bottom of that window or under Help > About.
 Japanese interface labels are included below to help you follow the English guide.
 
-■ System Requirements
+## System Requirements
 
 This package is intended for 64-bit Windows 11. The main application,
 Dictionary Core, and Virtual Desktop Tool run with standard privileges.
 ClipSel and Alt-Space require administrator approval at launch.
 
-■ Included Modules
+## Included Modules
 
 - ClipSel v4.1.11 retrieves previously copied text and images and stores reusable snippets.
 - Virtual Desktop Tool v2.0.0.4 changes workspaces with keyboard shortcuts.
 - Dictionary Core v2.3.0 edits custom word lists and prepares them for another input app.
 - Alt-Space v3.2.25 switches input modes with Alt, a long press of Space, or conversion keys.
 
-■ Getting Started
+## Getting Started
 
 1. Extract the entire ZIP. Keep CoreSwitch.exe beside the Modules folder
    and preserve the executable names and folder layout.
@@ -41,7 +43,7 @@ Use Commander Settings (司令塔設定) to choose whether CoreSwitch starts wit
 Windows and which resident modules start automatically. The window's close
 button hides it. Use Exit Commander (司令塔を終了) to exit CoreSwitch.
 
-■ Use AI Newline (Enter-kun) in Chrome
+## Use AI Newline (Enter-kun) in Chrome
 
 This Chrome extension makes Enter start a new line and Ctrl+Enter send in
 supported AI chats. Click Enterくん in the Commander to see the ten supported
@@ -49,7 +51,7 @@ sites. Click Chrome ウェブストアへ to open the Chrome Web Store and add t
 extension. In Chrome's Extensions menu, open CoreSwitch AI Newline and check
 Enable AI Newline. Click キャンセル in the guide to close it.
 
-■ Try ClipSel in a Minute
+## Try ClipSel in a Minute
 
 1. Click Launch (起動) beside ClipSel. Open Notepad, type “apple” and “orange”,
    and copy each word separately with Ctrl+C.
@@ -58,7 +60,7 @@ Enable AI Newline. Click キャンセル in the guide to close it.
 3. Double-click the “apple” row. The word appears in Notepad. Press Ctrl+Shift+U
    to reopen the list, or Esc to hide it.
 
-■ Find, Order and Paste Clipboard Items
+## Find, Order and Paste Clipboard Items
 
 ClipSel captures supported items you copy while it is running. As well as
 retrieving old text, you can assemble notes or insert a reusable greeting.
@@ -88,14 +90,14 @@ Speed and disk usage depend on your PC and the contents of your history.
   paste after a restart as well. Their underlying text and attachments remain
   on disk. Clear All History removes all stored history entries and attachments.
 
-■ Switch Workspaces with Virtual Desktop Tool
+## Switch Workspaces with Virtual Desktop Tool
 
 Windows virtual desktops let you group windows by task on one PC. For example,
 you can keep reference material on one desktop and a writing app on another.
 Press Alt+I to create a desktop, Alt+K to move left, Alt+O to move right,
 and Alt+L to close the current desktop.
 
-■ Switch Between Japanese and Alphanumeric Input with Alt-Space
+## Switch Between Japanese and Alphanumeric Input with Alt-Space
 
 Start Alt-Space and press Ctrl+Alt+I to open its settings. Under Basic Style
 (基本スタイル), choose an Alt tap, a long press of Space, or both. For an Alt tap,
@@ -120,7 +122,7 @@ on), press a key assigned to IME switching in Alt-Space once. On the test PC,
 Alt, Henkan and Muhenkan each restored Hiragana. If switching fails, try the
 keyboard's Kana key (カナ／かな) to return to Japanese input.
 
-■ Share Your Custom Words with Dictionary Core
+## Share Your Custom Words with Dictionary Core
 
 A user dictionary stores words such as names, addresses and technical terms
 under short readings. Dictionary Core opens a file exported by your original
@@ -129,7 +131,7 @@ you can transfer custom words from Google Japanese Input on a PC to flick on
 a phone. Transfer the exported file to the destination device and import it
 in the destination input app.
 
-■ ATOK Word List Conversion (Beta)
+## ATOK Word List Conversion (Beta)
 
 Dictionary Core converts files between ATOK, Google/Mozc, MS IME, Simeji,
 and flick. Export an ATOK text word list from the ATOK Dictionary Utility,
@@ -145,7 +147,7 @@ dictionary. File conversion across all five formats was tested with sample
 data. Import into ATOK and compatibility with every IME or device version
 remain unverified. Try importing a small sample into a separate dictionary first.
 
-■ Five-Day Trial and License Activation
+## Five-Day Trial and License Activation
 
 You can try CoreSwitch free for five days (120 hours) from your first launch.
 The trial period continues while CoreSwitch is closed or the PC is off.
@@ -171,17 +173,17 @@ For a replacement of an older key, contact support with your Machine ID and orde
 BOOTH  https://masatech.booth.pm/
 License requests and support  masatech.dev.apps@gmail.com
 
-■ Changes in v3.0.21
+## Changes in v3.0.21
 
 - Includes Alt-Space v3.2.25. The Windows ChatGPT app can use an assigned Alt
   tap to switch the IME without opening Appshots.
 
-■ Changes in v3.0.20
+## Changes in v3.0.20
 
 - The free trial now lasts five days from first launch. Purchase and license
   registration are available after the trial expires.
 
-■ Changes in v3.0.19
+## Changes in v3.0.19
 
 - The ClipSel clipboard reader no longer installs a keyboard hook. Search and
   list shortcuts are handled inside the ClipSel window.
@@ -191,12 +193,12 @@ License requests and support  masatech.dev.apps@gmail.com
 - Alt-Space saves its diagnostic log next to CoreSwitch.exe. It does not log
   the text you type.
 
-■ Help and Updates
+## Help and Updates
 
 Open Help (ヘルプ) > User Guide (English) to read this guide in the app.
 About shows the installed version and support contact.
 
-■ Update Notifications and Updating in Place
+## Update Notifications and Updating in Place
 
 1. Download the new distribution ZIP and extract it into a separate location.
 2. In the running copy of CoreSwitch, click Exit Commander (司令塔を終了).
@@ -211,7 +213,7 @@ CoreSwitch checks for a public GitHub release at startup. When a newer version
 is available, it offers to open the download page. To check manually, choose
 Help > Check Updates on GitHub (GitHubで更新を確認).
 
-■ Troubleshooting
+## Troubleshooting
 
 Launch modules from the CoreSwitch main window. If a launch authorization error
 persists, confirm that the main executable is named CoreSwitch.exe and is beside
@@ -219,7 +221,7 @@ the Modules folder. When contacting support, include the version, module name,
 and error message. Launch logs are under %AppData%\MasaTech\CoreSwitch\Diagnostics.
 Review logs before sharing. License keys and clipboard history are unnecessary.
 
-■ Data Location and Removal
+## Data Location and Removal
 
 ClipSel stores its history and snippets under Modules\Data or
 %LocalAppData%\MasaTech\CoreSwitch\ClipSel\Data. Commander settings are stored
@@ -229,7 +231,7 @@ want to use your history and snippets later, copy the Data folder to a separate
 location before deleting the extracted application folder. You can manage the
 settings and data stored in AppData separately.
 
-■ Distribution Files and Third-party Software
+## Distribution Files and Third-party Software
 
 - CoreSwitch.exe and Modules contain the main application and four modules.
 - README_JP.txt and README_EN.txt provide Japanese and English instructions.
