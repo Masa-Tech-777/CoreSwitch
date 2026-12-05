@@ -1,8 +1,8 @@
-CoreSwitch
+CoreSwitch 2026年12月5日
 README EN / Distribution Guide
 ============================================================
 
-v3.0.16
+v3.0.21
 
 ■ Introduction
 
@@ -22,10 +22,10 @@ ClipSel and Alt-Space require administrator approval at launch.
 
 ■ Included Modules
 
-- ClipSel v4.1.8 retrieves previously copied text and images and stores reusable snippets.
+- ClipSel v4.1.11 retrieves previously copied text and images and stores reusable snippets.
 - Virtual Desktop Tool v2.0.0.4 changes workspaces with keyboard shortcuts.
 - Dictionary Core v2.3.0 edits custom word lists and prepares them for another input app.
-- Alt-Space v3.2.11 switches input modes with Alt, a long press of Space, or conversion keys.
+- Alt-Space v3.2.25 switches input modes with Alt, a long press of Space, or conversion keys.
 
 ■ Getting Started
 
@@ -46,8 +46,8 @@ button hides it. Use Exit Commander (司令塔を終了) to exit CoreSwitch.
 This Chrome extension makes Enter start a new line and Ctrl+Enter send in
 supported AI chats. Click Enterくん in the Commander to see the ten supported
 sites. Click Chrome ウェブストアへ to open the Chrome Web Store and add the
-extension. Open CoreSwitch AI Newline from Chrome's Extensions menu and check
-Enable AI Newline. Click キャンセル to close the guide.
+extension. In Chrome's Extensions menu, open CoreSwitch AI Newline and check
+Enable AI Newline. Click キャンセル in the guide to close it.
 
 ■ Try ClipSel in a Minute
 
@@ -105,6 +105,16 @@ Apply (設定を適用) when ready. An optional on-screen display shows the inpu
 mode in the center of the screen. The Google Japanese Input indicators “あ”
 and “A” near the text cursor were also confirmed on the test PC.
 
+In the ChatGPT app for Windows, choose Right Alt Only or Both Alt Keys to
+switch the IME with a tap of an assigned Alt key and keep typing without
+opening Appshots. With Both Alt Keys selected, pressing both Alt keys for
+Appshots and shortcuts that start with Alt are unavailable in ChatGPT.
+Choose Right Alt Only to use Left Alt for regular shortcuts.
+
+To use Appshots alongside Alt-Space, open Settings in ChatGPT, select
+Appshots, and set the hotkey to Shift + Shift. Press both Shift keys together
+to open Appshots, or select None to turn off the shortcut.
+
 If Google Japanese Input shows "_A" (half-width alphanumeric while the IME is
 on), press a key assigned to IME switching in Alt-Space once. On the test PC,
 Alt, Henkan and Muhenkan each restored Hiragana. If switching fails, try the
@@ -135,13 +145,20 @@ dictionary. File conversion across all five formats was tested with sample
 data. Import into ATOK and compatibility with every IME or device version
 remain unverified. Try importing a small sample into a separate dictionary first.
 
-■ 60-Minute Trial and License Activation
+■ Five-Day Trial and License Activation
 
-An unregistered installation has a 60-minute cumulative trial. Registering
-the issued key removes the time limit. The key is tied to the Machine ID
-used in your request. To unregister it, choose Remove License and Return to
-Trial (ライセンスを削除して試用版に戻す). Any trial time already used is carried over.
-You can register your key again on a PC with the same Machine ID.
+You can try CoreSwitch free for five days (120 hours) from your first launch.
+The trial period continues while CoreSwitch is closed or the PC is off.
+If you are upgrading from the 60-minute trial, you can try the five-day
+offer once, starting when you first launch v3.0.20 or later.
+When the trial expires, the modules stop. You can still open
+License Registration (ライセンス登録) to visit BOOTH or register a license key.
+
+Registering the issued key removes the time limit. The key is tied to the
+Machine ID used in your request. If you remove your license, the original
+trial deadline still applies. You can register your key again on a PC
+with the same Machine ID.
+
 Starting with v3.0.9, CoreSwitch uses signed keys beginning with CS1-.
 For a replacement of an older key, contact support with your Machine ID and order number.
 
@@ -153,6 +170,26 @@ For a replacement of an older key, contact support with your Machine ID and orde
 
 BOOTH  https://masatech.booth.pm/
 License requests and support  masatech.dev.apps@gmail.com
+
+■ Changes in v3.0.21
+
+- Includes Alt-Space v3.2.25. The Windows ChatGPT app can use an assigned Alt
+  tap to switch the IME without opening Appshots.
+
+■ Changes in v3.0.20
+
+- The free trial now lasts five days from first launch. Purchase and license
+  registration are available after the trial expires.
+
+■ Changes in v3.0.19
+
+- The ClipSel clipboard reader no longer installs a keyboard hook. Search and
+  list shortcuts are handled inside the ClipSel window.
+- Alt-Space cancels a long-Space action if the input field changes before you
+  release Space. An Alt tap also cancels the switch if the input target changes
+  or new input arrives before the switch.
+- Alt-Space saves its diagnostic log next to CoreSwitch.exe. It does not log
+  the text you type.
 
 ■ Help and Updates
 
