@@ -2,7 +2,7 @@
 
 [日本語版 README](README.md)
 
-**v3.0.25**
+**v3.0.26**
 
 **Free for five days (120 hours) from first launch.** When the trial expires, the modules stop. Purchase information and license registration remain available.
 
