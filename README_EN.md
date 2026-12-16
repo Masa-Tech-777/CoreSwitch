@@ -2,7 +2,7 @@
 
 [日本語版 README](README.md)
 
-**v3.0.21**
+**v3.0.25**
 
 **Free for five days (120 hours) from first launch.** When the trial expires, the modules stop. Purchase information and license registration remain available.
 
@@ -50,6 +50,21 @@ supported AI chats. Click Enterくん in the Commander to see the ten supported
 sites. Click Chrome ウェブストアへ to open the Chrome Web Store and add the
 extension. In Chrome's Extensions menu, open CoreSwitch AI Newline and check
 Enable AI Newline. Click キャンセル in the guide to close it.
+
+## Clean Your Mouse or Keyboard
+
+1. Click the cleaning button (お掃除くん) in the main CoreSwitch window.
+   You can also use the CoreSwitch tray menu or press Ctrl+Shift+F12.
+2. Choose 30, 60, or 120 seconds. Then click Keyboard Cleaning (キーボード掃除)
+   or Mouse Cleaning (マウス掃除). The mode pauses one device at a time.
+3. The window displays the time left and how to resume input. To finish
+   early, click Resume (解除) during keyboard cleaning or press Esc during
+   mouse cleaning.
+
+Cleaning mode closes and restores input when Windows goes to sleep or
+hibernates. It also restores input on resume if cleaning mode is still
+active. On laptops that report their lid state to Windows, closing the lid
+also restores input.
 
 ## Try ClipSel in a Minute
 
@@ -172,6 +187,11 @@ For a replacement of an older key, contact support with your Machine ID and orde
 
 BOOTH  https://masatech.booth.pm/
 License requests and support  masatech.dev.apps@gmail.com
+
+## Changes in v3.0.25
+
+- Added the cleaning mode button below Enter-kun in the Commander.
+- Cleaning mode pauses either mouse or keyboard input and releases it manually, when the timer expires, or when Windows reports sleep, hibernation, or lid closure.
 
 ## Changes in v3.0.21
 
