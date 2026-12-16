@@ -188,7 +188,7 @@ For a replacement of an older key, contact support with your Machine ID and orde
 BOOTH  https://masatech.booth.pm/
 License requests and support  masatech.dev.apps@gmail.com
 
-## Changes in v3.0.25
+## Changes in v3.0.26
 
 - Added the cleaning mode button below Enter-kun in the Commander.
 - Cleaning mode pauses either mouse or keyboard input and releases it manually, when the timer expires, or when Windows reports sleep, hibernation, or lid closure.
