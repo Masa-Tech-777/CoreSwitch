@@ -244,4 +244,4 @@ ClipSelの履歴と定型文は Modules\Data または
 製品の利用条件は、第三者ライセンスが認める権利を制限しません。
 
 開発  MasaTech / イタチ・Spica・Mahiru
-サポート  masatech.dev.apps@gmail.com
+サポート  masatech.dev.lab@gmail.com
