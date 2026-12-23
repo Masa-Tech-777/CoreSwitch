@@ -268,4 +268,4 @@ notice and full license texts in the app. Third-party software remains subject t
 Product terms do not restrict the rights those licenses grant.
 
 Developed by MasaTech / Itachi, Spica and Mahiru
-Support  masatech.dev.apps@gmail.com
+Support  masatech.dev.lab@gmail.com
