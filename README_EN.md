@@ -195,7 +195,7 @@ For a replacement of an older key, contact support with your Machine ID and orde
 3. Enter the issued key and select Verify and Register (認証して登録).
 
 BOOTH  https://masatech.booth.pm/
-License requests and support  masatech.dev.apps@gmail.com
+License requests and support  masatech.dev.lab@gmail.com
 
 ■ Changes in v3.0.29
 - Added support for importing Mozkey user dictionaries and updated both dictionary conversion buttons to name Mozkey.
