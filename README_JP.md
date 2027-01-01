@@ -180,7 +180,7 @@ v3.0.9からは、CS1-で始まる署名付きキーを使います。
    ［申請文＆宛先を一括コピー］または［メール申請 (メーラー起動)］が使えます。
 3. 届いたキーを入力し、［認証して登録］を押します。
 
-BOOTH  https://masatech.booth.pm/
+BOOTH  https://masatech.booth.pm/  
 ライセンス申請・サポート  masatech.dev.apps@gmail.com
 
 ■ ヘルプ・更新情報
@@ -284,4 +284,4 @@ ClipSelの履歴と定型文は Modules\Data または
 製品の利用条件は、第三者ライセンスが認める権利を制限しません。
 
 開発  MasaTech / イタチ・Spica・Mahiru
-サポート  masatech.dev.apps@gmail.com
+サポート  masatech.dev.lab@gmail.com
